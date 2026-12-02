@@ -1,0 +1,4 @@
+<div id="hamza-hip-body"></div>
+<script>
+(function(){const root=document.getElementById('hamza-hip-body');const urls=['https://cdn.jsdelivr.net/gh/davaygazu/hamza@main/pages/hip/body.html','https://raw.githubusercontent.com/davaygazu/hamza/main/pages/hip/body.html'];async function load(){for(const url of urls){try{const c=new AbortController();const t=setTimeout(()=>c.abort(),4500);let r;try{r=await fetch(url,{signal:c.signal});if(!r.ok)throw Error(r.status);const html=await r.text();if(!html.includes('dh-online'))throw Error('Invalid HTML');root.innerHTML=html;}finally{clearTimeout(t)}root.querySelectorAll('script').forEach(old=>{const el=document.createElement('script');for(const a of old.attributes)el.setAttribute(a.name,a.value);el.textContent=old.textContent;old.replaceWith(el)});return;}catch(e){}}root.textContent='Не удалось загрузить разделы страницы. Обновите страницу.';}load()})();
+</script>
